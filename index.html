@@ -4,17 +4,61 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cours de violon en ligne | Professeur à Paris – Sachiko Kuroiwa</title>
-<meta name="description" content="Cours de violon en ligne avec Sachiko Kuroiwa, violoniste professionnelle basée à Paris. Tous niveaux, enfants et adultes. Cours individuels, abonnement mensuel. Essai gratuit 30 min.">
-<meta name="keywords" content="cours de violon en ligne, professeur de violon en ligne, cours de violon adulte, cours de violon enfant, cours de violon Paris, leçon de violon en ligne, apprendre le violon en ligne">
+<meta name="description" content="Cours de violon en ligne avec Sachiko Kuroiwa, violoniste professionnelle à Paris. Enfants et adultes, tous niveaux. Premier cours d'essai gratuit de 30 min.">
 <meta name="author" content="Sachiko Kuroiwa">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://kuroiwa72-cell.github.io/Sachi-violon/">
+<link rel="icon" href="logo.png">
 <!-- Open Graph (pour les partages sur les réseaux sociaux) -->
+<meta property="og:site_name" content="L'Atelier du Violon sur le Toit">
 <meta property="og:title" content="Cours de violon en ligne | Sachiko Kuroiwa – Paris">
 <meta property="og:description" content="Cours de violon en ligne avec une violoniste professionnelle basée à Paris. Tous niveaux, enfants et adultes. Essai gratuit 30 min.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kuroiwa72-cell.github.io/Sachi-violon/">
 <meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://kuroiwa72-cell.github.io/Sachi-violon/hero.jpg">
+<meta property="og:image:alt" content="Sachiko Kuroiwa, professeur de violon en ligne à Paris, jouant du violon">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Données structurées (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://kuroiwa72-cell.github.io/Sachi-violon/#website",
+      "url": "https://kuroiwa72-cell.github.io/Sachi-violon/",
+      "name": "L'Atelier du Violon sur le Toit",
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://kuroiwa72-cell.github.io/Sachi-violon/#organization",
+      "name": "L'Atelier du Violon sur le Toit",
+      "url": "https://kuroiwa72-cell.github.io/Sachi-violon/",
+      "logo": "https://kuroiwa72-cell.github.io/Sachi-violon/logo.png",
+      "description": "Cours de violon et de solfège en ligne, pour enfants et adultes, tous niveaux.",
+      "founder": { "@id": "https://kuroiwa72-cell.github.io/Sachi-violon/#sachiko" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kuroiwa72-cell.github.io/Sachi-violon/#sachiko",
+      "name": "Sachiko Kuroiwa",
+      "alternateName": "黒岩 幸子",
+      "jobTitle": "Violoniste et professeur de violon",
+      "url": "https://kuroiwa72-cell.github.io/Sachi-violon/",
+      "knowsLanguage": ["fr", "en", "ja"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Paris",
+        "addressCountry": "FR"
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -666,9 +710,9 @@
     <li><a href="#about">À propos</a></li>
     <li><a href="#bio">Biographie</a></li>
     <li><a href="#cours">Cours</a></li>
+    <li><a href="#tarifs">Tarifs</a></li>
     <li><a href="#temoignages">Avis</a></li>
     <li><a href="#parcours">Parcours</a></li>
-    <li><a href="#tarifs">Tarifs</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -677,8 +721,8 @@
 <div class="hero">
   <div class="hero-content">
     <img src="logo.png" alt="L'Atelier du Violon sur le Toit" style="width:180px;margin-bottom:1.5rem;display:block;">
-    <div class="hero-tag">Cours de violon en ligne · Paris</div>
-    <h1>Apprenez le violon<br>avec une <em>artiste</em><br>basée à Paris.</h1>
+    <div class="hero-tag">Professeur de violon · Tous niveaux</div>
+    <h1>Cours de violon en ligne<br>avec une <em>artiste</em><br>basée à Paris.</h1>
     <p class="hero-sub">
       Cours individuels en ligne avec Sachiko Kuroiwa, violoniste professionnelle forte de plus de 20 ans d'expérience en Europe. De débutant à avancé, pour enfants et adultes.
     </p>
@@ -686,7 +730,7 @@
     <a href="#contact" class="btn btn-outline">Essai gratuit</a>
   </div>
   <div class="hero-photos">
-    <img src="hero.jpg" alt="Sachiko Kuroiwa jouant du violon" style="object-position:center 20%;">
+    <img src="hero.jpg" alt="Sachiko Kuroiwa, professeur de violon à Paris, jouant du violon" fetchpriority="high" style="object-position:center 20%;">
   </div>
 </div>
 
@@ -777,7 +821,7 @@
     </div>
   </div>
   <div class="course-card fade-in" style="margin-top:2rem;padding:2rem;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.06);">
-    <strong style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:white;display:block;margin-bottom:0.8rem;">🎼 Solfège en ligne</strong>
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:white;display:block;margin-bottom:0.8rem;">🎼 Cours de solfège en ligne</h3>
     <p style="font-size:0.88rem;line-height:1.7;color:rgba(255,255,255,0.75);">Vous ne savez pas lire la musique ? Pas de problème ! Des cours de solfège clairs et progressifs pour apprendre à déchiffrer les partitions et comprendre le rythme — en complément idéal du violon.</p>
   </div>
 </section>
@@ -867,7 +911,6 @@
   </div>
 </div>
 
-<!-- FREE TRIAL -->
 <!-- TÉMOIGNAGES -->
 <div id="temoignages" style="background:var(--beige);padding:5rem 3rem;">
     <h2>Ce que disent <em>mes élèves</em></h2>
@@ -907,7 +950,6 @@
 
     </div>
   </div>
-</div>
 
 <!-- PARCOURS -->
 <div id="parcours" style="background:#2a1a0e;padding:5rem 3rem;">
@@ -917,7 +959,7 @@
 
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:3rem;align-items:start;">
       <div class="fade-in">
-        <img src="milano.jpg" alt="Orchestre Symphonique de Milan" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
+        <img src="milano.jpg" alt="Orchestre Symphonique de Milan" loading="lazy" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
         <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#d98b68;margin-bottom:0.8rem;">🎻 Milan · 1999–2004</h3>
         <p style="font-size:0.9rem;line-height:1.8;color:rgba(255,255,255,0.75);">
           L'orchestre est pour moi une seconde « famille ». C'est à Milan que j'ai trouvé ma première maison musicale, au sein de l'Orchestra Sinfonica di Milano sous la direction de Riccardo Chailly. Une expérience fondatrice, inoubliable.
@@ -928,7 +970,7 @@
       </div>
 
       <div class="fade-in">
-        <img src="bruxelles.jpg" alt="Brussels Chamber Orchestra" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
+        <img src="bruxelles.jpg" alt="Brussels Chamber Orchestra" loading="lazy" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
         <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#d98b68;margin-bottom:0.8rem;">🎶 Bruxelles & au-delà</h3>
         <p style="font-size:0.9rem;line-height:1.8;color:rgba(255,255,255,0.75);">
           Après l'Italie, de nouveaux compagnons de route m'attendaient au Brussels Chamber Orchestra. Ensemble, nous avons partagé de nombreuses aventures musicales : une tournée au Mexique en tant que concertiste, le Festival de Crans-Montana en Suisse avec Vadim Repin, et un programme pédagogique avec le violoniste Gilles Apap à travers la France.
@@ -950,6 +992,7 @@
 
 <div class="divider"><span class="divider-icon">✦</span></div>
 
+<!-- FREE TRIAL -->
 <div class="trial-banner">
   <h2>Cours d'essai gratuit · 30 minutes</h2>
   <p>Pas encore convaincu(e) ? Essayez un cours sans engagement. Contactez-moi pour réserver votre séance découverte !</p>
@@ -972,7 +1015,7 @@
 <!-- FOOTER -->
 <footer>
   <strong>Yaneura Violon en ligne · Sachiko Kuroiwa</strong>
-  © 2025 · Paris, France · Cours de violon en ligne · Tous droits réservés
+  © 2025–2026 · Paris, France · Cours de violon en ligne · Tous droits réservés
 </footer>
 
 <script>
