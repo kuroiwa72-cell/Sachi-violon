@@ -58,18 +58,18 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --cream: #faf6f0;
-    --beige: #f0e8da;
-    --terracotta: #c4714a;
-    --terracotta-light: #d98b68;
-    --terracotta-dark: #a05535;
-    --brown: #6b4226;
-    --text: #3a2a1e;
-    --text-light: #5f4434;
-    --gold: #b8935a;
+    --cream: #fffdf4;
+    --beige: #f2eee0;
+    --terracotta: #c8201a;
+    --terracotta-light: #ffd23f;
+    --terracotta-dark: #9f1712;
+    --brown: #111111;
+    --text: #111111;
+    --text-light: #2b2b2b;
+    --gold: #c8201a;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -79,8 +79,8 @@
   body {
     background: var(--cream);
     color: var(--text);
-    font-family: 'Jost', sans-serif;
-    font-weight: 400;
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 500;
     overflow-x: hidden;
   }
 
@@ -93,15 +93,15 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: rgba(250,246,240,0.92);
+    background: rgba(255,253,244,0.96);
     backdrop-filter: blur(8px);
-    border-bottom: 1px solid rgba(180,140,100,0.15);
+    border-bottom: 3px solid #111;
   }
 
   .nav-logo {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.3rem;
-    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 500;
     color: var(--terracotta-dark);
     letter-spacing: 0.05em;
   }
@@ -114,7 +114,7 @@
 
   .nav-links a {
     text-decoration: none;
-    font-size: 0.8rem;
+    font-size: 0.9rem; font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--text-light);
@@ -131,7 +131,7 @@
     right: -5%;
     width: 55%;
     height: 120%;
-    background: radial-gradient(ellipse at center, rgba(196,113,74,0.12) 0%, transparent 70%);
+    background: radial-gradient(ellipse at center, rgba(255,255,255,0.5) 0%, transparent 70%);
     pointer-events: none;
   }
 
@@ -142,7 +142,7 @@
     top: 50%;
     transform: translateY(-50%);
     font-size: 28rem;
-    color: rgba(196,113,74,0.06);
+    color: rgba(17,17,17,0.07);
     pointer-events: none;
     font-family: serif;
     line-height: 1;
@@ -165,7 +165,7 @@
     object-fit: cover;
     object-position: center top;
     border-radius: 2px;
-    box-shadow: 12px 12px 40px rgba(106,66,38,0.15);
+    box-shadow: 12px 12px 0 #1d4ea8;
   }
 
   .hero {
@@ -199,9 +199,9 @@
   }
 
   h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(3rem, 6vw, 5rem);
-    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 5vw, 3.9rem);
+    font-weight: 500;
     line-height: 1.1;
     color: var(--brown);
     margin-bottom: 1.5rem;
@@ -213,7 +213,7 @@
   }
 
   .hero-sub {
-    font-size: 1rem;
+    font-size: 1.1rem;
     line-height: 1.8;
     color: var(--text-light);
     max-width: 520px;
@@ -248,6 +248,14 @@
     background: var(--terracotta);
     color: white;
   }
+
+  /* HERO : fond rosé */
+  .hero { background: #ffd23f; }
+  .hero h1 em { color: #c8201a; }
+  .hero .hero-tag { color: #111; }
+  .hero .hero-tag::before { background: #111; }
+  .hero .btn-outline { color: #111; border-color: #111; }
+  .hero .btn-outline:hover { background: #111; color: #fff; }
 
   /* DIVIDER */
   .divider {
@@ -286,9 +294,9 @@
   }
 
   h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 500;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+    font-weight: 600;
     color: var(--brown);
     margin-bottom: 1.5rem;
     line-height: 1.2;
@@ -326,7 +334,7 @@
 
   .highlight-item strong {
     display: block;
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 1.1rem;
     color: var(--brown);
     margin-bottom: 0.3rem;
@@ -340,30 +348,30 @@
 
   /* SECTION COLORS */
   .about-section-wrap {
-    background: #3a2a1e;
+    background: #1d4ea8;
     padding: 6rem 3rem;
   }
 
-  .about-section-wrap .section-tag { color: #d98b68; }
+  .about-section-wrap .section-tag { color: #ffd23f; }
   .about-section-wrap h2 { color: white; }
-  .about-section-wrap h2 em { color: #d98b68; }
-  .about-section-wrap .about-text p { color: rgba(255,255,255,0.92); }
-  .about-section-wrap .highlight-item { background: rgba(255,255,255,0.08); border-left-color: #d98b68; }
+  .about-section-wrap h2 em { color: #ffd23f; }
+  .about-section-wrap .about-text p { color: #fff; }
+  .about-section-wrap .highlight-item { background: rgba(255,255,255,0.08); border-left-color: #ffd23f; }
   .about-section-wrap .highlight-item strong { color: white; }
-  .about-section-wrap .highlight-item span { color: rgba(255,255,255,0.92); }
+  .about-section-wrap .highlight-item span { color: #fff; }
 
   .courses-section-wrap {
-    background: #1a3a2a;
+    background: #11803f;
     padding: 6rem 3rem;
   }
 
-  .courses-section-wrap .section-tag { color: #7ec8a0; }
+  .courses-section-wrap .section-tag { color: #ffd23f; }
   .courses-section-wrap h2 { color: white; }
-  .courses-section-wrap h2 em { color: #7ec8a0; }
+  .courses-section-wrap h2 em { color: #ffd23f; }
   .courses-section-wrap .course-card { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.1); }
   .courses-section-wrap .course-card h3 { color: white; }
-  .courses-section-wrap .course-card p { color: rgba(255,255,255,0.92); }
-  .courses-section-wrap .course-card.featured { background: #2d7a4f; border-color: #2d7a4f; }
+  .courses-section-wrap .course-card p { color: #fff; }
+  .courses-section-wrap .course-card.featured { background: #c8201a; border-color: #c8201a; }
   .bio-section {
     background: var(--beige);
     padding: 5rem 3rem;
@@ -390,9 +398,9 @@
   }
 
   .bio-name {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 2rem;
-    font-weight: 500;
+    font-weight: 600;
     color: var(--brown);
     line-height: 1.2;
     margin-bottom: 0.5rem;
@@ -452,9 +460,9 @@
   }
 
   .course-card h3 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 1.4rem;
-    font-weight: 500;
+    font-weight: 600;
     margin-bottom: 0.8rem;
     color: var(--brown);
   }
@@ -467,7 +475,7 @@
     color: var(--text-light);
   }
 
-  .course-card.featured p { color: rgba(255,255,255,0.92); }
+  .course-card.featured p { color: #fff; }
 
   /* PRICING */
   .pricing-section {
@@ -497,7 +505,7 @@
   }
 
   .pricing-card.highlight {
-    background: var(--brown);
+    background: #1d4ea8;
     color: white;
   }
 
@@ -513,9 +521,9 @@
   }
 
   .pricing-card h3 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 1.5rem;
-    font-weight: 500;
+    font-weight: 600;
     margin-bottom: 0.5rem;
     color: var(--brown);
   }
@@ -523,9 +531,9 @@
   .pricing-card.highlight h3 { color: white; }
 
   .pricing-price {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 2.8rem;
-    font-weight: 400;
+    font-weight: 500;
     color: var(--terracotta);
     margin: 0.8rem 0 0.3rem;
     line-height: 1;
@@ -539,7 +547,7 @@
     margin-bottom: 1.2rem;
   }
 
-  .pricing-card.highlight .pricing-unit { color: rgba(255,255,255,0.92); }
+  .pricing-card.highlight .pricing-unit { color: #fff; }
 
   .pricing-features {
     list-style: none;
@@ -548,7 +556,7 @@
     color: var(--text-light);
   }
 
-  .pricing-card.highlight .pricing-features { color: rgba(255,255,255,0.92); }
+  .pricing-card.highlight .pricing-features { color: #fff; }
 
   .pricing-features li {
     padding: 0.4rem 0;
@@ -576,7 +584,7 @@
   .pricing-note {
     margin-top: 2.5rem;
     padding: 1.2rem 1.5rem;
-    background: rgba(196,113,74,0.08);
+    background: rgba(255,210,63,0.35);
     border-left: 3px solid var(--terracotta);
     font-size: 0.95rem;
     color: var(--text-light);
@@ -585,7 +593,7 @@
 
   /* FREE TRIAL */
   .trial-banner {
-    background: #2d7a4f;
+    background: #c8201a;
     color: white;
     text-align: center;
     padding: 4rem 3rem;
@@ -599,7 +607,7 @@
 
   .trial-banner p {
     font-size: 1rem;
-    color: rgba(255,255,255,0.92);
+    color: #fff;
     margin-bottom: 2rem;
   }
 
@@ -634,25 +642,25 @@
 
   .contact-email {
     display: inline-block;
-    font-family: 'Jost', sans-serif;
+    font-family: 'Source Sans 3', sans-serif;
     font-size: 1rem;
     letter-spacing: 0.08em;
     color: white;
-    background: #2d7a4f;
+    background: #1d4ea8;
     text-decoration: none;
     padding: 1rem 2.5rem;
     transition: background 0.3s, transform 0.2s;
   }
 
   .contact-email:hover {
-    background: #1f5c3a;
+    background: #143a82;
     transform: translateY(-2px);
   }
 
   /* FOOTER */
   footer {
     background: var(--brown);
-    color: rgba(255,255,255,0.92);
+    color: #fff;
     text-align: center;
     padding: 2.5rem;
     font-size: 0.8rem;
@@ -661,7 +669,7 @@
 
   footer strong {
     color: rgba(255,255,255,0.9);
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 1rem;
     display: block;
     margin-bottom: 0.5rem;
@@ -820,8 +828,8 @@
     </div>
   </div>
   <div class="course-card fade-in" style="margin-top:2rem;padding:2rem;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.06);">
-    <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:white;display:block;margin-bottom:0.8rem;">🎼 Cours de solfège en ligne</h3>
-    <p style="font-size:0.98rem;line-height:1.7;color:rgba(255,255,255,0.92);">Vous ne savez pas lire la musique ? Pas de problème ! Des cours de solfège clairs et progressifs pour apprendre à déchiffrer les partitions et comprendre le rythme — en complément idéal du violon.</p>
+    <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;color:white;display:block;margin-bottom:0.8rem;">🎼 Cours de solfège en ligne</h3>
+    <p style="font-size:0.98rem;line-height:1.7;color:#fff;">Vous ne savez pas lire la musique ? Pas de problème ! Des cours de solfège clairs et progressifs pour apprendre à déchiffrer les partitions et comprendre le rythme — en complément idéal du violon.</p>
   </div>
 </section>
 </div>
@@ -902,7 +910,7 @@
     </div>
 
     <div class="pricing-note fade-in">
-      <strong style="color:var(--brown);font-family:'Cormorant Garamond',serif;">🎼 Solfège · </strong>
+      <strong style="color:var(--brown);font-family:'Playfair Display',serif;">🎼 Solfège · </strong>
       30 € la séance de 45 min — ou 20 € en complément d'un cours de violon.<br>
       <br>
       Les créneaux sont fixés ensemble, selon vos disponibilités. Paiement par virement bancaire ou PayPal.
@@ -915,13 +923,13 @@
     <h2>Ce que disent <em>mes élèves</em></h2>
     <div style="display:flex;align-items:center;justify-content:center;gap:0.5rem;margin:0.5rem 0 2.5rem;">
       <span style="color:#f4a800;font-size:1.4rem;">★★★★★</span>
-      <span style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--brown);">5.0 · Google</span>
+      <span style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--brown);">5.0 · Google</span>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
 
       <div class="fade-in" style="background:white;padding:2.5rem;border-radius:2px;text-align:left;">
         <div style="color:#f4a800;font-size:1.2rem;margin-bottom:1rem;">★★★★★</div>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;line-height:1.7;color:var(--text);font-style:italic;margin-bottom:1.5rem;">
+        <p style="font-family:'Playfair Display',serif;font-size:1.15rem;line-height:1.7;color:var(--text);font-style:italic;margin-bottom:1.5rem;">
           « Sachiko est une professeure très investie, chaleureuse et sérieuse ! Je la recommande vivement ! »
         </p>
         <div style="display:flex;align-items:center;gap:0.8rem;">
@@ -935,7 +943,7 @@
 
       <div class="fade-in" style="background:white;padding:2.5rem;border-radius:2px;text-align:left;">
         <div style="color:#f4a800;font-size:1.2rem;margin-bottom:1rem;">★★★★★</div>
-        <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;line-height:1.7;color:var(--text);font-style:italic;margin-bottom:1.5rem;">
+        <p style="font-family:'Playfair Display',serif;font-size:1.15rem;line-height:1.7;color:var(--text);font-style:italic;margin-bottom:1.5rem;">
           « Super professeur qui allie un enseignement irréprochable à des qualités humaines magnifiques. Je la recommande TRÈS fortement. »
         </p>
         <div style="display:flex;align-items:center;gap:0.8rem;">
@@ -951,39 +959,39 @@
   </div>
 
 <!-- PARCOURS -->
-<div id="parcours" style="background:#2a1a0e;padding:5rem 3rem;">
+<div id="parcours" style="background:#141414;padding:5rem 3rem;">
   <div style="max-width:1100px;margin:0 auto;">
-    <div class="section-tag" style="color:#d98b68;">Mon parcours</div>
+    <div class="section-tag" style="color:#ffd23f;">Mon parcours</div>
     <h2 style="color:white;">Des scènes d'Europe <em>à votre écran</em></h2>
 
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:3rem;align-items:start;">
       <div class="fade-in">
         <img src="milano.jpg" alt="Orchestre Symphonique de Milan" loading="lazy" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#d98b68;margin-bottom:0.8rem;">🎻 Milan · 1999–2004</h3>
-        <p style="font-size:1rem;line-height:1.8;color:rgba(255,255,255,0.92);">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:400;color:#ffd23f;margin-bottom:0.8rem;">🎻 Milan · 1999–2004</h3>
+        <p style="font-size:1rem;line-height:1.8;color:#fff;">
           L'orchestre est pour moi une seconde « famille ». C'est à Milan que j'ai trouvé ma première maison musicale, au sein de l'Orchestra Sinfonica di Milano sous la direction de Riccardo Chailly. Une expérience fondatrice, inoubliable.
         </p>
-        <p style="font-size:1rem;line-height:1.8;color:rgba(255,255,255,0.92);margin-top:0.8rem;">
+        <p style="font-size:1rem;line-height:1.8;color:#fff;margin-top:0.8rem;">
           Curieusement, à l'université au Japon, je redoutais l'orchestre ! Je cherchais à « comprendre » la musique collective avec ma tête, au lieu de la ressentir dans mon corps. C'est à Milan que j'ai vraiment appris à m'abandonner au flux musical.
         </p>
       </div>
 
       <div class="fade-in">
         <img src="bruxelles.jpg" alt="Brussels Chamber Orchestra" loading="lazy" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#d98b68;margin-bottom:0.8rem;">🎶 Bruxelles & au-delà</h3>
-        <p style="font-size:1rem;line-height:1.8;color:rgba(255,255,255,0.92);">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:400;color:#ffd23f;margin-bottom:0.8rem;">🎶 Bruxelles & au-delà</h3>
+        <p style="font-size:1rem;line-height:1.8;color:#fff;">
           Après l'Italie, de nouveaux compagnons de route m'attendaient au Brussels Chamber Orchestra. Ensemble, nous avons partagé de nombreuses aventures musicales : une tournée au Mexique en tant que concertiste, le Festival de Crans-Montana en Suisse avec Vadim Repin, et un programme pédagogique avec le violoniste Gilles Apap à travers la France.
         </p>
-        <p style="font-size:1rem;line-height:1.8;color:rgba(255,255,255,0.92);margin-top:0.8rem;">
+        <p style="font-size:1rem;line-height:1.8;color:#fff;margin-top:0.8rem;">
           Et enfin : l'Opéra National de Paris, où j'ai joué comme musicienne extra pendant 7 ans. Une expérience précieuse et irremplaçable.
         </p>
       </div>
     </div>
 
-    <div class="fade-in" style="margin-top:3rem;padding:2rem;background:rgba(255,255,255,0.06);border-left:3px solid #d98b68;">
-      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:white;margin-bottom:1rem;">💡 La détente comme force — ce que j'enseigne</h3>
-      <p style="font-size:1rem;line-height:1.8;color:rgba(255,255,255,0.92);">
-        Ce que j'enseigne à tous mes élèves, c'est avant tout la <em style="color:#d98b68;">détente corporelle</em> — l'état optimal pour jouer du violon. Ce n'est pas une technique spéciale, mais une façon d'être présent. L'enthousiasme, la passion ou l'anxiété peuvent paradoxalement créer des tensions qui éloignent de la musique idéale. Mon enseignement vise à libérer le corps de ces réactions inutiles, pour que la musique puisse s'exprimer librement, à chaque instant.
+    <div class="fade-in" style="margin-top:3rem;padding:2rem;background:rgba(255,255,255,0.06);border-left:3px solid #ffd23f;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:400;color:white;margin-bottom:1rem;">💡 La détente comme force — ce que j'enseigne</h3>
+      <p style="font-size:1rem;line-height:1.8;color:#fff;">
+        Ce que j'enseigne à tous mes élèves, c'est avant tout la <em style="color:#ffd23f;">détente corporelle</em> — l'état optimal pour jouer du violon. Ce n'est pas une technique spéciale, mais une façon d'être présent. L'enthousiasme, la passion ou l'anxiété peuvent paradoxalement créer des tensions qui éloignent de la musique idéale. Mon enseignement vise à libérer le corps de ces réactions inutiles, pour que la musique puisse s'exprimer librement, à chaque instant.
       </p>
     </div>
   </div>
