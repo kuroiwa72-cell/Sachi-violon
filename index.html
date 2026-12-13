@@ -691,6 +691,75 @@
   @media (max-width: 768px) {
     .verdi-grid { grid-template-columns: 1fr; }
   }
+  /* PARCOURS – PHOTOS PAR ANNÉE */
+  .chrono-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .chrono-card { background: #164b73; }
+
+  .chrono-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+  }
+
+  .chrono-text { padding: 1.8rem 2rem 2rem; }
+
+  .chrono-year {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 0.6rem;
+  }
+
+  .chrono-text p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.9);
+  }
+
+  .opera-card {
+    background: #000;
+    margin-top: 2rem;
+    padding: 3.5rem 2rem;
+    text-align: center;
+  }
+
+  .opera-card h3 {
+    font-family: 'Jost', sans-serif;
+    font-weight: 500;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: white;
+    margin-bottom: 2rem;
+  }
+
+  .opera-card img {
+    display: block;
+    margin: 0 auto 2rem;
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .opera-card p {
+    max-width: 640px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.9;
+    color: rgba(255,255,255,0.9);
+  }
+
+  @media (max-width: 768px) {
+    .chrono-grid { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
@@ -982,9 +1051,32 @@
           Après l'Italie, de nouveaux compagnons de route m'attendaient au Brussels Chamber Orchestra. Ensemble, nous avons partagé de nombreuses aventures musicales : une tournée au Mexique en tant que concertiste, le Festival de Crans-Montana en Suisse avec Vadim Repin, et un programme pédagogique avec le violoniste Gilles Apap à travers la France.
         </p>
         <p style="font-size:0.9rem;line-height:1.8;color:rgba(255,255,255,0.75);margin-top:0.8rem;">
-          Et enfin : l'Opéra National de Paris, où j'ai joué comme musicienne extra pendant 7 ans. Une expérience précieuse et irremplaçable.
+          Et enfin : l'Opéra National de Paris, où j'ai joué comme violoniste supplémentaire pendant 7 ans. Une expérience précieuse et irremplaçable.
         </p>
       </div>
+    </div>
+
+    <div class="chrono-grid">
+      <div class="chrono-card fade-in">
+        <img src="crans-montana.jpg" alt="Le Brussels Chamber Orchestra au festival de Crans-Montana, en Suisse, avec Vadim Repin">
+        <div class="chrono-text">
+          <div class="chrono-year">2015</div>
+          <p>Une photo prise lorsque le Brussels Chamber Orchestra (BCO) a été invité au festival de Crans-Montana, en Suisse. J'y ai joué avec le génial violoniste Vadim Repin (au centre).</p>
+        </div>
+      </div>
+      <div class="chrono-card fade-in">
+        <img src="mexique.jpg" alt="Concert lors de la tournée au Mexique, 2006">
+        <div class="chrono-text">
+          <div class="chrono-year">2006</div>
+          <p>Une photo d'un concert de la tournée au Mexique. Le poste de violon solo, c'était moi.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="opera-card fade-in">
+      <h3>Opéra de Paris</h3>
+      <img src="opera.jpg" alt="Sachiko Kuroiwa dans la salle de l'Opéra de Paris">
+      <p>Le travail dont je rêvais, obtenu après mon arrivée à Paris. J'ai joué pendant sept ans à l'Opéra de Paris comme violoniste supplémentaire. Une expérience irremplaçable.</p>
     </div>
 
     <div class="fade-in" style="margin-top:3rem;padding:2rem;background:rgba(255,255,255,0.06);border-left:3px solid #d98b68;">
