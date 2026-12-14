@@ -18,15 +18,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --cream: #faf6f0;
-    --beige: #f0e8da;
-    --terracotta: #c4714a;
-    --terracotta-light: #d98b68;
-    --terracotta-dark: #a05535;
-    --brown: #6b4226;
-    --text: #3a2a1e;
-    --text-light: #7a5c48;
-    --gold: #b8935a;
+    --cream: #fdfbf6;
+    --beige: #e9eefa;
+    --terracotta: #e4202b;
+    --terracotta-light: #ff5b61;
+    --terracotta-dark: #b3141d;
+    --brown: #0a1f5c;
+    --text: #12172b;
+    --text-light: #4a5068;
+    --gold: #e4202b;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -52,7 +52,7 @@
     align-items: center;
     background: rgba(250,246,240,0.92);
     backdrop-filter: blur(8px);
-    border-bottom: 1px solid rgba(180,140,100,0.15);
+    border-bottom: 1px solid rgba(10,31,92,0.15);
   }
 
   .nav-logo {
@@ -88,7 +88,7 @@
     right: -5%;
     width: 55%;
     height: 120%;
-    background: radial-gradient(ellipse at center, rgba(196,113,74,0.12) 0%, transparent 70%);
+    background: radial-gradient(ellipse at center, rgba(228,32,43,0.12) 0%, transparent 70%);
     pointer-events: none;
   }
 
@@ -99,7 +99,7 @@
     top: 50%;
     transform: translateY(-50%);
     font-size: 28rem;
-    color: rgba(196,113,74,0.06);
+    color: rgba(228,32,43,0.06);
     pointer-events: none;
     font-family: serif;
     line-height: 1;
@@ -122,7 +122,7 @@
     object-fit: cover;
     object-position: center top;
     border-radius: 2px;
-    box-shadow: 12px 12px 40px rgba(106,66,38,0.15);
+    box-shadow: 12px 12px 40px rgba(10,31,92,0.15);
   }
 
   .hero {
@@ -297,30 +297,31 @@
 
   /* SECTION COLORS */
   .about-section-wrap {
-    background: #3a2a1e;
+    background: #0b3fa8;
     padding: 6rem 3rem;
   }
 
-  .about-section-wrap .section-tag { color: #d98b68; }
+  .about-section-wrap .section-tag { color: #ffffff; }
   .about-section-wrap h2 { color: white; }
-  .about-section-wrap h2 em { color: #d98b68; }
-  .about-section-wrap .about-text p { color: rgba(255,255,255,0.8); }
-  .about-section-wrap .highlight-item { background: rgba(255,255,255,0.08); border-left-color: #d98b68; }
+  .about-section-wrap h2 em { color: #ff8085; }
+  .about-section-wrap .about-text p { color: rgba(255,255,255,0.9); }
+  .about-section-wrap .highlight-item { background: rgba(255,255,255,0.12); border-left-color: #e4202b; }
   .about-section-wrap .highlight-item strong { color: white; }
-  .about-section-wrap .highlight-item span { color: rgba(255,255,255,0.7); }
+  .about-section-wrap .highlight-item span { color: rgba(255,255,255,0.85); }
 
   .courses-section-wrap {
-    background: #1a3a2a;
+    background: #e4202b;
     padding: 6rem 3rem;
   }
 
-  .courses-section-wrap .section-tag { color: #7ec8a0; }
+  .courses-section-wrap .section-tag { color: #ffffff; }
   .courses-section-wrap h2 { color: white; }
-  .courses-section-wrap h2 em { color: #7ec8a0; }
-  .courses-section-wrap .course-card { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.1); }
+  .courses-section-wrap h2 em { color: #0a1f5c; }
+  .courses-section-wrap .course-card { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.4); }
   .courses-section-wrap .course-card h3 { color: white; }
-  .courses-section-wrap .course-card p { color: rgba(255,255,255,0.75); }
-  .courses-section-wrap .course-card.featured { background: #2d7a4f; border-color: #2d7a4f; }
+  .courses-section-wrap .course-card p { color: rgba(255,255,255,0.92); }
+  .courses-section-wrap .course-card.featured { background: #0a1f5c; border-color: #0a1f5c; }
+
   .bio-section {
     background: var(--beige);
     padding: 5rem 3rem;
@@ -385,7 +386,7 @@
 
   .course-card {
     padding: 2.5rem 2rem;
-    border: 1px solid rgba(180,140,100,0.25);
+    border: 1px solid rgba(10,31,92,0.25);
     background: white;
     position: relative;
     transition: transform 0.3s, box-shadow 0.3s;
@@ -393,7 +394,7 @@
 
   .course-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 40px rgba(106,66,38,0.1);
+    box-shadow: 0 12px 40px rgba(10,31,92,0.1);
   }
 
   .course-card.featured {
@@ -509,7 +510,7 @@
 
   .pricing-features li {
     padding: 0.4rem 0;
-    border-bottom: 1px solid rgba(180,140,100,0.12);
+    border-bottom: 1px solid rgba(10,31,92,0.12);
     display: flex;
     gap: 0.6rem;
   }
@@ -533,7 +534,7 @@
   .pricing-note {
     margin-top: 2.5rem;
     padding: 1.2rem 1.5rem;
-    background: rgba(196,113,74,0.08);
+    background: rgba(228,32,43,0.08);
     border-left: 3px solid var(--terracotta);
     font-size: 0.85rem;
     color: var(--text-light);
@@ -542,7 +543,7 @@
 
   /* FREE TRIAL */
   .trial-banner {
-    background: #2d7a4f;
+    background: #e4202b;
     color: white;
     text-align: center;
     padding: 4rem 3rem;
@@ -595,14 +596,14 @@
     font-size: 1rem;
     letter-spacing: 0.08em;
     color: white;
-    background: #2d7a4f;
+    background: #0b3fa8;
     text-decoration: none;
     padding: 1rem 2.5rem;
     transition: background 0.3s, transform 0.2s;
   }
 
   .contact-email:hover {
-    background: #1f5c3a;
+    background: #0a1f5c;
     transform: translateY(-2px);
   }
 
@@ -699,7 +700,7 @@
     margin-top: 3rem;
   }
 
-  .chrono-card { background: #164b73; }
+  .chrono-card { background: #0b3fa8; }
 
   .chrono-card img {
     width: 100%;
@@ -951,7 +952,7 @@
       </div>
     </div>
 
-    <div class="pricing-card fade-in" style="margin-top:2rem;border:1px solid rgba(180,140,100,0.25);">
+    <div class="pricing-card fade-in" style="margin-top:2rem;border:1px solid rgba(10,31,92,0.25);">
       <div class="pricing-badge">Programme spécialisé</div>
       <h3>Orchestre Académie · 90 min</h3>
       <div class="pricing-price">55 €</div>
@@ -1016,7 +1017,7 @@
 </div>
 
 <!-- MILAN – LA VERDI -->
-<div id="milan" style="background:#164b73;padding:5rem 3rem;">
+<div id="milan" style="background:#0b3fa8;padding:5rem 3rem;">
   <div class="verdi-grid">
     <div class="fade-in" style="text-align:center;">
       <div class="verdi-title">Orchestra Sinfonica di Milano “La Verdi”</div>
@@ -1027,15 +1028,15 @@
 </div>
 
 <!-- PARCOURS -->
-<div id="parcours" style="background:#2a1a0e;padding:5rem 3rem;">
+<div id="parcours" style="background:#10131f;padding:5rem 3rem;">
   <div style="max-width:1100px;margin:0 auto;">
-    <div class="section-tag" style="color:#d98b68;">Mon parcours</div>
+    <div class="section-tag" style="color:#ff5b61;">Mon parcours</div>
     <h2 style="color:white;">Des scènes d'Europe <em>à votre écran</em></h2>
 
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:3rem;align-items:start;">
       <div class="fade-in">
         <img src="milano.jpg" alt="Orchestre Symphonique de Milan" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#d98b68;margin-bottom:0.8rem;">🎻 Milan · 1999–2004</h3>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#ff5b61;margin-bottom:0.8rem;">🎻 Milan · 1999–2004</h3>
         <p style="font-size:0.9rem;line-height:1.8;color:rgba(255,255,255,0.75);">
           L'orchestre est pour moi une seconde « famille ». C'est à Milan que j'ai trouvé ma première maison musicale, au sein de l'Orchestra Sinfonica di Milano sous la direction de Riccardo Chailly. Une expérience fondatrice, inoubliable.
         </p>
@@ -1046,7 +1047,7 @@
 
       <div class="fade-in">
         <img src="bruxelles.jpg" alt="Brussels Chamber Orchestra" style="width:100%;height:280px;object-fit:cover;border-radius:2px;margin-bottom:1.5rem;">
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#d98b68;margin-bottom:0.8rem;">🎶 Bruxelles & au-delà</h3>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:#ff5b61;margin-bottom:0.8rem;">🎶 Bruxelles & au-delà</h3>
         <p style="font-size:0.9rem;line-height:1.8;color:rgba(255,255,255,0.75);">
           Après l'Italie, de nouveaux compagnons de route m'attendaient au Brussels Chamber Orchestra. Ensemble, nous avons partagé de nombreuses aventures musicales : une tournée au Mexique en tant que concertiste, le Festival de Crans-Montana en Suisse avec Vadim Repin, et un programme pédagogique avec le violoniste Gilles Apap à travers la France.
         </p>
@@ -1079,10 +1080,10 @@
       <p>Le travail dont je rêvais, obtenu après mon arrivée à Paris. J'ai joué pendant sept ans à l'Opéra de Paris comme violoniste supplémentaire. Une expérience irremplaçable.</p>
     </div>
 
-    <div class="fade-in" style="margin-top:3rem;padding:2rem;background:rgba(255,255,255,0.06);border-left:3px solid #d98b68;">
+    <div class="fade-in" style="margin-top:3rem;padding:2rem;background:rgba(255,255,255,0.06);border-left:3px solid #ff5b61;">
       <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:white;margin-bottom:1rem;">💡 La détente comme force — ce que j'enseigne</h3>
       <p style="font-size:0.9rem;line-height:1.8;color:rgba(255,255,255,0.75);">
-        Ce que j'enseigne à tous mes élèves, c'est avant tout la <em style="color:#d98b68;">détente corporelle</em> — l'état optimal pour jouer du violon. Ce n'est pas une technique spéciale, mais une façon d'être présent. L'enthousiasme, la passion ou l'anxiété peuvent paradoxalement créer des tensions qui éloignent de la musique idéale. Mon enseignement vise à libérer le corps de ces réactions inutiles, pour que la musique puisse s'exprimer librement, à chaque instant.
+        Ce que j'enseigne à tous mes élèves, c'est avant tout la <em style="color:#ff5b61;">détente corporelle</em> — l'état optimal pour jouer du violon. Ce n'est pas une technique spéciale, mais une façon d'être présent. L'enthousiasme, la passion ou l'anxiété peuvent paradoxalement créer des tensions qui éloignent de la musique idéale. Mon enseignement vise à libérer le corps de ces réactions inutiles, pour que la musique puisse s'exprimer librement, à chaque instant.
       </p>
     </div>
   </div>
@@ -1091,7 +1092,7 @@
 <!-- MON ORCHESTRE -->
 <div id="orchestre" style="background:var(--cream);padding:5rem 3rem;">
   <div style="max-width:1100px;margin:0 auto;">
-    <img src="orchestre.jpg" alt="L'Orchestre Symphonique de Milan en répétition, avant l'arrivée de Sachiko Kuroiwa" style="width:100%;height:520px;object-fit:cover;object-position:center 60%;border-radius:2px;box-shadow:12px 12px 40px rgba(106,66,38,0.15);">
+    <img src="orchestre.jpg" alt="L'Orchestre Symphonique de Milan en répétition, avant l'arrivée de Sachiko Kuroiwa" style="width:100%;height:520px;object-fit:cover;object-position:center 60%;border-radius:2px;box-shadow:12px 12px 40px rgba(10,31,92,0.15);">
     <div style="max-width:760px;margin:3rem auto 0;">
       <div class="section-tag">Orchestre</div>
       <h2>L'orchestre, <em>pour moi</em></h2>
