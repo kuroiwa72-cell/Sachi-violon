@@ -297,28 +297,30 @@
 
   /* SECTION COLORS */
   .about-section-wrap {
-    background: #1f3a5f;
+    background: #dfb04a;
     padding: 6rem 3rem;
   }
 
-  .about-section-wrap .section-tag { color: #ffffff; }
-  .about-section-wrap h2 { color: white; }
-  .about-section-wrap h2 em { color: #ff8085; }
-  .about-section-wrap .about-text p { color: rgba(255,255,255,0.9); }
-  .about-section-wrap .highlight-item { background: rgba(255,255,255,0.1); border-left-color: #e4202b; }
-  .about-section-wrap .highlight-item strong { color: white; }
-  .about-section-wrap .highlight-item span { color: rgba(255,255,255,0.85); }
+  .about-section-wrap .section-tag { color: #14284b; }
+  .about-section-wrap h2 { color: #14284b; }
+  .about-section-wrap h2 em { color: #a8141c; }
+  .about-section-wrap .about-text p { color: #2b2a22; }
+  .about-section-wrap .highlight-item { background: rgba(255,255,255,0.45); border-left-color: #1f3a5f; }
+  .about-section-wrap .highlight-item strong { color: #14284b; }
+  .about-section-wrap .highlight-item span { color: #3a3f55; }
 
   .courses-section-wrap {
-    background: #ffffff;
+    background: #dfb04a;
     padding: 6rem 3rem;
   }
 
-  .courses-section-wrap .course-card { border-top: 3px solid #e4202b; }
-  .courses-section-wrap .course-card.featured { background: #e4202b; border-color: #e4202b; }
+  .courses-section-wrap .section-tag { color: #14284b; }
+  .courses-section-wrap h2 em { color: #a8141c; }
+  .courses-section-wrap .course-card { background: #ffffff; border-top: 3px solid #e4202b; }
+  .courses-section-wrap .course-card.featured { background: #1f3a5f; border-color: #1f3a5f; border-top-color: #e4202b; }
 
   .bio-section {
-    background: var(--beige);
+    background: #e8b4bc;
     padding: 5rem 3rem;
     margin: 0;
     max-width: 100%;
@@ -538,7 +540,7 @@
 
   /* FREE TRIAL */
   .trial-banner {
-    background: #e4202b;
+    background: #1f3a5f;
     color: white;
     text-align: center;
     padding: 4rem 3rem;
@@ -756,6 +758,27 @@
   @media (max-width: 768px) {
     .chrono-grid { grid-template-columns: 1fr; }
   }
+
+  /* HERO – BLUE */
+  .hero { background: #1f3a5f; }
+  .hero::before { background: radial-gradient(ellipse at center, rgba(255,255,255,0.10) 0%, transparent 70%); }
+  .hero::after { color: rgba(255,255,255,0.06); }
+  .hero .hero-tag { color: #e8bd55; }
+  .hero .hero-tag::before { background: #e8bd55; }
+  .hero h1 { color: #ffffff; }
+  .hero h1 em { color: #e8bd55; }
+  .hero .hero-sub { color: rgba(255,255,255,0.88); }
+  .hero .btn-outline { border-color: #ffffff; color: #ffffff; }
+  .hero .btn-outline:hover { background: #ffffff; color: #1f3a5f; }
+  .hero-photos img { box-shadow: 12px 12px 40px rgba(0,0,0,0.35); }
+
+  /* BIOGRAPHIE – ROSE */
+  .bio-section .section-tag { color: #14284b; }
+  .bio-section h2 em { color: #a8141c; }
+  .bio-section .bio-text p { color: #2c3150; }
+
+  /* BANNER – BLUE */
+  .trial-banner .btn-white { color: #14284b; }
 </style>
 </head>
 <body>
